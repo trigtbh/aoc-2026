@@ -1,0 +1,5 @@
+**/__pycache__
+inputs/*.txt
+cookie.txt
+**/.DS_Store
+**/._*
