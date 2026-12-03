@@ -5,3 +5,6 @@ Seemingly too easy, and the pt. 2 solution is literally a one-character change f
 
 ### Day 2
 At first I thought this was opcode (in a way it sorta is? but I'd imagine there's another true opcode question coming up soon). The pt. 2 solution also is maybe a bit too difficult for a day 2 problem, if the pattern wasn't easy to find.
+
+### Day 3
+God I love brute force
